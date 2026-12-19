@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Resep - ResepKita</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .detail-recipe {
+            background: white;
+            max-width: 950px;
+            margin: 35px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            display: none;
+            gap: 25px;
+            align-items: flex-start;
+        }
+
+        .detail-recipe:target {
+            display: flex;
+        }
+
+        .detail-recipe img {
+            width: 300px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .detail-content {
+            flex: 1;
+        }
+
+        .detail-content h2 {
+            color: #b85f82;
+            margin-top: 0;
+        }
+
+        .detail-content h3 {
+            color: #704454;
+            margin-bottom: 8px;
+        }
+
+        .detail-content li {
+            margin-bottom: 7px;
+            line-height: 1.5;
+        }
+
+        .back-button {
+            text-align: center;
+            margin: 35px;
+        }
+
+        .back-button a {
+            background: #d98ba8;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+
+        @media(max-width: 650px) {
+            .detail-recipe {
+                flex-direction: column;
+                margin: 20px;
+            }
+
+            .detail-recipe img {
+                width: 100%;
+                height: 230px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Resep<span>Kita.</span></h2>
+        <ul class="nav-menu">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="resep.html" class="active">Resep</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-title">
+    <h1>Detail Resep</h1>
+    <p>Bahan dan cara membuat hidangan favoritmu.</p>
+</section>
+
+<!-- MAKANAN -->
+
+<section class="detail-recipe" id="nasi-goreng">
+    <img src="images/nasigoreng.jpg" alt="Nasi Goreng">
+    <div class="detail-content">
+        <h2>Nasi Goreng</h2>
+        <p>Nasi goreng sederhana yang lezat untuk sarapan.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>1 piring nasi putih</li>
+            <li>2 siung bawang putih</li>
+            <li>2 siung bawang merah</li>
+            <li>1 butir telur</li>
+            <li>2 sendok makan kecap manis</li>
+            <li>Garam secukupnya</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Haluskan bawang putih dan bawang merah.</li>
+            <li>Tumis bumbu hingga harum.</li>
+            <li>Masukkan telur dan aduk hingga matang.</li>
+            <li>Masukkan nasi dan kecap manis.</li>
+            <li>Aduk rata lalu sajikan.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="rendang">
+    <img src="images/rendang.jpg" alt="Rendang">
+    <div class="detail-content">
+        <h2>Rendang</h2>
+        <p>Masakan daging khas Padang kaya rempah.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>500 gram daging sapi</li>
+            <li>500 ml santan</li>
+            <li>Bawang merah dan putih</li>
+            <li>Cabai sesuai selera</li>
+            <li>Serai dan daun jeruk</li>
+            <li>Garam secukupnya</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Haluskan bawang dan cabai.</li>
+            <li>Tumis bumbu hingga harum.</li>
+            <li>Masukkan daging sapi.</li>
+            <li>Tambahkan santan dan rempah.</li>
+            <li>Masak hingga daging empuk dan bumbu mengental.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="ayam-goreng">
+    <img src="images/ayamgoreng.jpg" alt="Ayam Goreng">
+    <div class="detail-content">
+        <h2>Ayam Goreng</h2>
+        <p>Ayam goreng gurih dengan bumbu sederhana.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>500 gram ayam</li>
+            <li>3 siung bawang putih</li>
+            <li>Ketumbar</li>
+            <li>Kunyit</li>
+            <li>Garam</li>
+            <li>Minyak goreng</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Haluskan semua bumbu.</li>
+            <li>Lumuri ayam dengan bumbu.</li>
+            <li>Diamkan selama 20 menit.</li>
+            <li>Ungkep ayam hingga matang.</li>
+            <li>Goreng hingga kecokelatan.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="soto-ayam">
+    <img src="images/sotoayam.jpg" alt="Soto Ayam">
+    <div class="detail-content">
+        <h2>Soto Ayam</h2>
+        <p>Sup ayam hangat dengan kuah rempah.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>250 gram ayam</li>
+            <li>1 liter air</li>
+            <li>Bawang merah dan putih</li>
+            <li>Kunyit</li>
+            <li>Serai dan daun jeruk</li>
+            <li>Garam</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Rebus ayam hingga matang.</li>
+            <li>Haluskan bumbu.</li>
+            <li>Tumis bumbu hingga harum.</li>
+            <li>Masukkan bumbu ke kuah ayam.</li>
+            <li>Masak hingga bumbu meresap.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="mie-goreng">
+    <img src="images/miegoreng.jpg" alt="Mie Goreng">
+    <div class="detail-content">
+        <h2>Mie Goreng</h2>
+        <p>Mie goreng praktis dengan sayuran.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>1 bungkus mie telur</li>
+            <li>1 butir telur</li>
+            <li>Sawi secukupnya</li>
+            <li>2 siung bawang putih</li>
+            <li>Kecap manis</li>
+            <li>Garam</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Rebus mie hingga matang.</li>
+            <li>Tumis bawang putih.</li>
+            <li>Masukkan telur dan sayuran.</li>
+            <li>Tambahkan mie dan kecap.</li>
+            <li>Aduk rata dan sajikan.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="bakso">
+    <img src="images/bakso.jpg" alt="Bakso">
+    <div class="detail-content">
+        <h2>Bakso</h2>
+        <p>Bakso dengan kuah gurih dan hangat.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>10 butir bakso</li>
+            <li>1 liter kaldu</li>
+            <li>Bawang putih</li>
+            <li>Daun bawang</li>
+            <li>Garam dan merica</li>
+            <li>Mie atau bihun</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Tumis bawang putih.</li>
+            <li>Didihkan air kaldu.</li>
+            <li>Masukkan tumisan bawang.</li>
+            <li>Tambahkan bakso dan bumbu.</li>
+            <li>Masak hingga matang.</li>
+        </ol>
+    </div>
+</section>
+
+<!-- MINUMAN -->
+
+<section class="detail-recipe" id="es-jeruk">
+    <img src="images/esjeruk.jpg" alt="Es Jeruk">
+    <div class="detail-content">
+        <h2>Es Jeruk</h2>
+        <p>Minuman segar dari perasan jeruk.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>3 buah jeruk</li>
+            <li>2 sendok makan gula</li>
+            <li>150 ml air</li>
+            <li>Es batu</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Belah dan peras jeruk.</li>
+            <li>Saring air jeruk.</li>
+            <li>Larutkan gula.</li>
+            <li>Campur jeruk dan air.</li>
+            <li>Tambahkan es batu.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="matcha">
+    <img src="images/matchalatte.jpg" alt="Matcha Latte">
+    <div class="detail-content">
+        <h2>Matcha Latte</h2>
+        <p>Perpaduan matcha dan susu yang lembut.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>1 sendok teh matcha</li>
+            <li>50 ml air hangat</li>
+            <li>200 ml susu</li>
+            <li>Gula secukupnya</li>
+            <li>Es batu</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Larutkan matcha dengan air hangat.</li>
+            <li>Aduk hingga rata.</li>
+            <li>Tambahkan gula.</li>
+            <li>Tuang susu dan es.</li>
+            <li>Aduk dan sajikan.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="es-cokelat">
+    <img src="images/escoklat.jpg" alt="Es Cokelat">
+    <div class="detail-content">
+        <h2>Es Cokelat</h2>
+        <p>Minuman cokelat dingin yang manis.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>2 sendok makan cokelat bubuk</li>
+            <li>200 ml susu</li>
+            <li>1 sendok makan gula</li>
+            <li>Es batu</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Campur cokelat dan gula.</li>
+            <li>Tambahkan sedikit air hangat.</li>
+            <li>Tuang susu.</li>
+            <li>Tambahkan es batu.</li>
+            <li>Sajikan.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="kopi-susu">
+    <img src="images/kopisusu.jpg" alt="Kopi Susu">
+    <div class="detail-content">
+        <h2>Kopi Susu</h2>
+        <p>Perpaduan kopi dan susu yang nikmat.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>1 sendok teh kopi</li>
+            <li>100 ml air panas</li>
+            <li>150 ml susu</li>
+            <li>Gula aren</li>
+            <li>Es batu</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Seduh kopi dengan air panas.</li>
+            <li>Masukkan gula aren.</li>
+            <li>Tambahkan es dan susu.</li>
+            <li>Tuangkan kopi.</li>
+            <li>Aduk sebelum diminum.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="smoothie">
+    <img src="images/stroberi.jpg" alt="Strawberry Smoothie">
+    <div class="detail-content">
+        <h2>Strawberry Smoothie</h2>
+        <p>Minuman stroberi yang segar dan lembut.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>8 buah stroberi</li>
+            <li>150 ml susu</li>
+            <li>1 sendok makan madu</li>
+            <li>Es batu</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Cuci dan potong stroberi.</li>
+            <li>Masukkan ke blender.</li>
+            <li>Tambahkan susu dan madu.</li>
+            <li>Tambahkan es batu.</li>
+            <li>Blender hingga halus.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="lemon-tea">
+    <img src="images/lemontea.jpg" alt="Lemon Tea">
+    <div class="detail-content">
+        <h2>Lemon Tea</h2>
+        <p>Teh dengan rasa lemon yang segar.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>1 kantong teh</li>
+            <li>200 ml air panas</li>
+            <li>1 buah lemon</li>
+            <li>Gula</li>
+            <li>Es batu</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Seduh teh dengan air panas.</li>
+            <li>Tambahkan gula.</li>
+            <li>Peras lemon.</li>
+            <li>Tambahkan irisan lemon dan es.</li>
+            <li>Aduk dan sajikan.</li>
+        </ol>
+    </div>
+</section>
+
+<!-- DESSERT -->
+
+<section class="detail-recipe" id="brownies">
+    <img src="images/brow.jpg" alt="Brownies">
+    <div class="detail-content">
+        <h2>Brownies</h2>
+        <p>Kue cokelat lembut dan manis.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>150 gram tepung</li>
+            <li>100 gram gula</li>
+            <li>100 gram cokelat</li>
+            <li>100 gram margarin</li>
+            <li>2 butir telur</li>
+            <li>Cokelat bubuk</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Lelehkan cokelat dan margarin.</li>
+            <li>Kocok telur dan gula.</li>
+            <li>Masukkan tepung.</li>
+            <li>Tambahkan cokelat leleh.</li>
+            <li>Panggang hingga matang.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="cheesecake">
+    <img src="images/ces.jpg" alt="Cheesecake">
+    <div class="detail-content">
+        <h2>Cheesecake</h2>
+        <p>Kue keju lembut dan creamy.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>200 gram cream cheese</li>
+            <li>100 gram biskuit</li>
+            <li>50 gram mentega</li>
+            <li>100 ml whipping cream</li>
+            <li>Gula</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Hancurkan biskuit dan campur mentega.</li>
+            <li>Tekan ke dasar loyang.</li>
+            <li>Kocok cream cheese dan gula.</li>
+            <li>Tuang di atas biskuit.</li>
+            <li>Dinginkan hingga mengeras.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="pisang-goreng">
+    <img src="images/pisanggoreng.jpg" alt="Pisang Goreng">
+    <div class="detail-content">
+        <h2>Pisang Goreng</h2>
+        <p>Camilan pisang goreng yang renyah.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>4 buah pisang</li>
+            <li>100 gram tepung</li>
+            <li>2 sendok makan gula</li>
+            <li>100 ml air</li>
+            <li>Garam</li>
+            <li>Minyak goreng</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Campur tepung, gula, garam, dan air.</li>
+            <li>Aduk hingga rata.</li>
+            <li>Potong pisang.</li>
+            <li>Celupkan pisang ke adonan.</li>
+            <li>Goreng hingga keemasan.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="puding">
+    <img src="images/pudingcoklat.jpg" alt="Puding Cokelat">
+    <div class="detail-content">
+        <h2>Puding Cokelat</h2>
+        <p>Puding cokelat lembut dan manis.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>1 bungkus agar-agar cokelat</li>
+            <li>500 ml susu</li>
+            <li>3 sendok makan gula</li>
+            <li>2 sendok makan cokelat bubuk</li>
+            <li>100 ml air</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Campur agar-agar, gula, dan cokelat.</li>
+            <li>Tuang susu dan air.</li>
+            <li>Aduk hingga rata.</li>
+            <li>Masak hingga mendidih.</li>
+            <li>Tuang ke cetakan dan dinginkan.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="pancake">
+    <img src="images/cek.jpg" alt="Pancake">
+    <div class="detail-content">
+        <h2>Pancake</h2>
+        <p>Kue lembut yang cocok untuk sarapan.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>150 gram tepung</li>
+            <li>1 butir telur</li>
+            <li>200 ml susu</li>
+            <li>2 sendok makan gula</li>
+            <li>Baking powder</li>
+            <li>Margarin</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Campur tepung, gula, dan baking powder.</li>
+            <li>Masukkan telur dan susu.</li>
+            <li>Aduk hingga rata.</li>
+            <li>Panaskan wajan.</li>
+            <li>Masak kedua sisi hingga matang.</li>
+        </ol>
+    </div>
+</section>
+
+<section class="detail-recipe" id="donat">
+    <img src="images/donat.jpg" alt="Donat">
+    <div class="detail-content">
+        <h2>Donat</h2>
+        <p>Donat empuk dengan berbagai topping.</p>
+        <h3>Bahan-bahan:</h3>
+        <ul>
+            <li>250 gram tepung</li>
+            <li>1 sendok teh ragi</li>
+            <li>2 sendok makan gula</li>
+            <li>1 butir telur</li>
+            <li>120 ml susu</li>
+            <li>Margarin</li>
+        </ul>
+        <h3>Cara Membuat:</h3>
+        <ol>
+            <li>Campur tepung, ragi, dan gula.</li>
+            <li>Masukkan telur dan susu.</li>
+            <li>Tambahkan margarin lalu uleni.</li>
+            <li>Diamkan hingga mengembang.</li>
+            <li>Bentuk dan goreng.</li>
+            <li>Beri topping sesuai selera.</li>
+        </ol>
+    </div>
+</section>
+
+<div class="back-button">
+    <a href="resep.html">← Kembali ke Daftar Resep</a>
+</div>
+
+<footer>
+    <h2>ResepKita.</h2>
+    <p>Temukan inspirasi masakan terbaik bersama kami.</p>
+    <p class="copyright">© 2026 ResepKita. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

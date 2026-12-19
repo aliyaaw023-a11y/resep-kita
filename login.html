@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - ResepKita</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff7f9;
+            color: #704454;
+        }
+
+        .login-container {
+            width: 90%;
+            max-width: 450px;
+            margin: 70px auto;
+            padding: 40px 35px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        h1 {
+            color: #d98ba8;
+            margin-bottom: 15px;
+        }
+
+        .login-container p {
+            line-height: 1.6;
+        }
+
+        label {
+            display: block;
+            text-align: left;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            margin-top: 8px;
+            border: 1px solid #decbd2;
+            border-radius: 9px;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 25px;
+            background: #d98ba8;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #c87594;
+        }
+
+        .register-link {
+            margin-top: 25px;
+        }
+
+        a {
+            color: #d47799;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <h1>Login ResepKita</h1>
+
+        <p>Selamat datang kembali!
+        Silakan masuk untuk melihat berbagai resep menarik.</p>
+
+        <form action="resep.html" method="get">
+
+            <label>Email</label>
+            <input type="email" placeholder="Masukkan alamat email" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Masukkan password" required>
+
+            <button type="submit">Login Sekarang</button>
+
+        </form>
+
+        <p class="register-link">
+            Belum punya akun?
+            <a href="daftar.html">Daftar di sini</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
